@@ -1,0 +1,23 @@
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Project specific
+*.png
+*.jpg
+*.pdf
+Jobs.md
+report.md
+
+# OS specific
+.DS_Store
+Thumbs.db
